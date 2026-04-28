@@ -1,0 +1,13 @@
+2026-04-28T21:24:14.631Z [INFO] ---------------------prepare appmod-confirm-upgrade-plan----------------------
+2026-04-28T21:24:14.792Z [INFO] [Tool.prepareInvocation]({name: appmod-confirm-upgrade-plan, input: {
+  "sessionId": "20260428212044"
+}}).
+2026-04-28T21:24:14.795Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-04-28T21:24:14.799Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Review [upgrade plan](file:///c:/Users/hardl/Estudos/calculadora-ir-testes/src/.github/java-upgrade/20260428212044/plan.md)",
+  "confirmationMessages": {
+    "title": "Plan generated",
+    "message": "Please review the generated plan and make any necessary adjustments before proceeding. You can modify the generated [`plan.md`](file:///c:/Users/hardl/Estudos/calculadora-ir-testes/src/.github/java-upgrade/20260428212044/plan.md) directly."
+  }
+}}).
+2026-04-28T21:24:14.805Z [INFO] ----------------------prepared appmod-confirm-upgrade-plan----------------------
